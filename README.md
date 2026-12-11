@@ -4,30 +4,6 @@
 
 I build AI-powered products end-to-end — from idea and system architecture to implementation, deployment, and iteration.
 
-With **5+ years of software engineering experience**, my background spans backend systems, frontend applications, databases, cloud infrastructure, and product development.
-
-Today, my focus is on **Applied AI Engineering** — building reliable LLM applications, retrieval systems, agentic workflows, and AI-native products.
-
-### 🚀 Featured Projects
-
-**[Nexus Research](https://github.com/maxdudko/nexus-research)** — AI-powered deep research agent
-
-A Python-first research application combining web search, document retrieval, and orchestrated AI workflows to produce structured reports with traceable sources.
-
-`Python` · `FastAPI` · `LangGraph` · `RAG` · `Next.js`
-
-**[Architect AI](https://github.com/maxdudko/architect-ai)** — AI-powered codebase intelligence
-
-An AI system that helps developers explore unfamiliar repositories, understand architecture, and accelerate onboarding.
-
-`TypeScript` · `NestJS` · `Next.js` · `RAG` · `Qdrant` · `Tree-sitter`
-
-**[MIRA](https://github.com/maxdudko/ai-assistant)** — Personal AI assistant
-
-An experimental AI assistant exploring persistent memory, contextual retrieval, task management, and LLM-driven actions.
-
-`TypeScript` · `NestJS` · `Next.js` · `PostgreSQL` · `pgvector`
-
 ### 🧠 Engineering Focus
 
 **AI Engineering**
